@@ -32,8 +32,8 @@ Hey there! I'm **Manjari Tripathi**, a third-year B.Tech Computer Science Engine
 - 🎓 B.Tech Computer Science & Engineering — 3rd Year.
 - 💻 Core interests: Java, Data Structures & Algorithms, and Problem Solving.
 - ⚙️ Backend Development: Spring Boot, REST APIs and application development.
-- 🌐 Frontend Development: React.js, JavaScript, HTML and CSS.
-- 🗄️ Databases: MySQL and MongoDB.
+- 🌐 Frontend Development: React.js, Next.js, HTML and CSS.
+- 🗄️ Databases: MySQL and PostgreSQL.
 - 🤖 Exploring AI integration and intelligent applications.
 - 🚀 Interested in innovative projects, scalable applications and open-source collaboration.
 
@@ -76,7 +76,7 @@ Hey there! I'm **Manjari Tripathi**, a third-year B.Tech Computer Science Engine
 ### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=light" />
+<img src="https://skillicons.dev/icons?i=mysql,postgresql&theme=light" />
 </p>
 
 ### Tools & Platforms
